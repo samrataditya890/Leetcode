@@ -1,11 +1,11 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        int rows=matrix.size();
-        int cols=matrix[0].size();
-        if(rows==0 && cols==0){
+        if(matrix.empty(),matrix[0].empty()){
             return false;
         }
+        int rows=matrix.size();
+        int cols=matrix[0].size();
 
         int row=0;
         int col=cols-1;
